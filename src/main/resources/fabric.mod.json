@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "usefulspear",
+	"version": "${version}",
+	"name": "UsefulSpear",
+	"description": "Makes spears in Minecraft more useful! Launch yourself with Elytra just like a Riptide Trident, but without the need for rain.",
+	"authors": [
+		"Nouridin"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/project/useful-spears",
+		"sources": "https://github.com/Nouridin/UsefulSpears"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/usefulspear/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.nouridin.UsefulSpear"
+		],
+		"fabric-datagen": [
+			"com.nouridin.UsefulSpearDataGenerator"
+		],
+		"client": [
+			"com.nouridin.UsefulSpearClient"
+		]
+	},
+	"mixins": [
+		"usefulspear.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
